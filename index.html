@@ -3,37 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Morgenbriefen (0600.no) – Lukket prøveutgave</title>
-  <meta name="description" content="Morgenbriefen (0600.no) – Daglig, redaktørstyrt analyse av internasjonal politikk, sikkerhet og geoøkonomi – ferdig lest på fire minutter før arbeidsdagen starter.">
-  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Morgenbriefen (0600.no) – Verden i klartekst før kl. 06.00</title>
+  <meta name="description" content="Redaktørstyrt morgenanalyse av internasjonal politikk, sikkerhet og geoøkonomi. Klar i innboksen før kl. 06.00 – lest på fire minutter. Abonner med Vipps uten bindingstid.">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#14284B">
+  <link rel="canonical" href="https://0600.no/">
 
-  <!-- Delingskort for Slack, Teams, SMS og LinkedIn -->
-  <meta property="og:title" content="Morgenbriefen (0600.no) – Verden i klartekst">
-  <meta property="og:description" content="Daglig, redaktørstyrt analyse av internasjonal politikk, sikkerhet og geoøkonomi – ferdig lest på fire minutter før arbeidsdagen starter.">
+  <!-- Delingskort for Facebook, LinkedIn, Microsoft Teams og Slack -->
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:site_name" content="Morgenbriefen · 0600.no">
+  <meta property="og:title" content="Morgenbriefen (0600.no) – Verden i klartekst før kl. 06.00">
+  <meta property="og:description" content="Kildekritisk morgenanalyse av utenriks, sikkerhet og geoøkonomi. Klar i innboksen før kl. 06.00 – lest på fire minutter. 0 % MVA og ingen bindingstid med Vipps.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://0600.no/">
   <meta property="og:image" content="https://0600.no/assets/morgenbriefen-header.png">
+  <meta property="og:image:width" content="1216">
+  <meta property="og:image:height" content="320">
+  <meta property="og:image:alt" content="Morgenbriefen – 0600 | Verden i klartekst">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Morgenbriefen (0600.no) – Verden i klartekst">
-  <meta name="twitter:description" content="Daglig, redaktørstyrt analyse av internasjonal politikk, sikkerhet og geoøkonomi – ferdig lest på fire minutter før arbeidsdagen starter.">
+  <meta name="twitter:title" content="Morgenbriefen (0600.no) – Verden i klartekst før kl. 06.00">
+  <meta name="twitter:description" content="Kildekritisk morgenanalyse av utenriks, sikkerhet og geoøkonomi. Klar i innboksen før kl. 06.00 – lest på fire minutter. 0 % MVA og ingen bindingstid med Vipps.">
   <meta name="twitter:image" content="https://0600.no/assets/morgenbriefen-header.png">
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%2314284B%22/><rect x=%2214%22 y=%2276%22 width=%2272%22 height=%226%22 rx=%223%22 fill=%22%235B94B5%22/><text x=%2250%22 y=%2261%22 font-family=%22Arial,Helvetica,sans-serif%22 font-weight=%22800%22 font-size=%2234%22 letter-spacing=%22-1%22 fill=%22%23FFFFFF%22 text-anchor=%22middle%22>0600</text></svg>">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "Morgenbriefen",
+    "alternateName": "0600.no",
+    "url": "https://0600.no/",
+    "logo": "https://0600.no/assets/0600-vipps-logo.png",
+    "email": "redaksjonen@0600.no",
+    "legalName": "BRUUNSRESEPT HALVOR BRUUN",
+    "taxID": "821081742",
+    "telephone": "+47 918 07 647",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Lusetjernveien 80",
+      "postalCode": "1253",
+      "addressLocality": "Oslo",
+      "addressCountry": "NO"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Halvor Bruun",
+      "jobTitle": "Ansvarlig redaktør",
+      "sameAs": [
+        "https://www.linkedin.com/in/halvorbruun/"
+      ]
+    }
+  }
+  </script>
+
   <style>
     :root {
+      --navy-950: #081223;
       --navy-900: #0C1930;
       --navy-800: #14284B;
+      --navy-700: #1E3A6A;
       --steel-400: #5B94B5;
-      --steel-600: #3B6E8C;
-      --steel-700: #2C556E;
-      --bg-page: #F6F8FB;
+      --steel-500: #4A80A0;
+      --steel-600: #356582;
+      --vipps-cta: #C93D0B;
+      --vipps-cta-hover: #AD3206;
+      --vipps-soft: #FFF5F0;
+      --vipps-border: #F6C5B2;
+      --bg-page: #F5F7FB;
       --bg-card: #FFFFFF;
       --bg-subtle: #F8FAFC;
-      --text-main: #182232;
-      --text-body: #2D3748;
-      --text-muted: #5A6B82;
+      --text-main: #121E2F;
+      --text-body: #263346;
+      --text-muted: #52637A;
       --border-light: #DCE3EE;
+      --border-strong: #C2CEE0;
+      --green-bg: #ECFDF5;
+      --green-border: #A7F3D0;
+      --green-text: #065F46;
+      --amber-bg: #FEFBF3;
+      --amber-border: #EAD8B1;
+      --amber-accent: #9A6B16;
+      --todo-bg: #FEF3C7;
+      --todo-border: #F59E0B;
+      --todo-text: #78350F;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
@@ -43,8 +96,8 @@
       padding: 0;
     }
 
-    html, body {
-      min-height: 100%;
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -53,192 +106,1860 @@
       color: var(--text-main);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 32px 20px;
     }
 
-    .card {
-      width: 100%;
-      max-width: 560px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 12px 32px rgba(12, 25, 48, 0.08);
+    a {
+      color: var(--steel-600);
+      text-underline-offset: 3px;
     }
 
-    .card-banner {
-      background-color: var(--navy-800);
-      display: block;
+    a:hover {
+      color: var(--navy-800);
     }
 
-    .card-banner img {
-      width: 100%;
-      height: auto;
-      display: block;
-      border: 0;
+    /* Slank, klebrig navigasjonslinje optimalisert for mobil først */
+    .site-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(12, 25, 48, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--steel-400);
     }
 
-    .top-meta {
+    .topbar-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 10px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      flex-wrap: wrap;
-      background: var(--bg-subtle);
-      border-top: 2px solid var(--steel-400);
-      border-bottom: 1px solid var(--border-light);
-      padding: 10px 38px;
     }
 
-    .domain-label {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.3px;
-      color: var(--steel-600);
-    }
-
-    .pilot-pill {
+    .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--navy-800);
-      letter-spacing: 0.2px;
+      gap: 10px;
+      text-decoration: none;
+      color: #FFFFFF;
     }
 
-    .pilot-dot {
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--navy-800);
+      border: 1px solid rgba(91, 148, 181, 0.55);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: -0.4px;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    .brand-text-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 16px;
+      color: #FFFFFF;
+      letter-spacing: -0.3px;
+    }
+
+    .brand-domain {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #93C5FD;
+    }
+
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .topbar-nav a {
+      color: #CBD5E1;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .topbar-nav a:hover {
+      color: #FFFFFF;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-login {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(203, 213, 225, 0.25);
+    }
+
+    .btn-login:hover {
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .btn-top-cta {
+      background: var(--vipps-cta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 6px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-top-cta:hover {
+      background: var(--vipps-cta-hover);
+      color: #FFFFFF;
+    }
+
+    /* Visuell merkevarestripe med Retina-banner */
+    .banner-strip {
+      background: var(--navy-800);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .banner-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 12px;
+    }
+
+    .banner-inner img {
+      display: block;
+      width: 100%;
+      max-height: 175px;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* 1. HERO – Bygget for konvertering over bretten */
+    .hero-section {
+      padding: 28px 0 36px;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-page) 100%);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #EEF3F9;
+      border: 1px solid var(--border-light);
+      color: var(--navy-800);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background-color: var(--steel-600);
+      background: var(--steel-600);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-size: 36px;
+      line-height: 1.17;
+      font-weight: 800;
+      letter-spacing: -0.7px;
+      color: var(--navy-950);
+      margin-bottom: 14px;
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      line-height: 1.58;
+      color: var(--text-body);
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .btn-vipps-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--vipps-cta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 13px 22px;
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(201, 61, 11, 0.22);
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-vipps-primary:hover {
+      background: var(--vipps-cta-hover);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #FFFFFF;
+      color: var(--navy-800);
+      border: 1px solid var(--border-strong);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 13px 18px;
+      border-radius: 8px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-secondary-hero:hover {
+      border-color: var(--navy-800);
+      background: var(--bg-subtle);
+      color: var(--navy-950);
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+      padding-top: 6px;
+    }
+
+    .trust-strip span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .trust-check {
+      color: var(--green-text);
+      font-weight: 800;
+    }
+
+    /* Dynamisk «I dagens utgave»-kort (kobler sosiale medier med landingssiden) */
+    .pulse-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-top: 4px solid var(--navy-800);
+      border-radius: 10px;
+      padding: 20px 22px;
+      box-shadow: 0 10px 28px rgba(12, 25, 48, 0.06);
+    }
+
+    .pulse-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .pulse-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--navy-800);
+    }
+
+    .pulse-live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--steel-500);
       display: inline-block;
     }
 
-    .card-body {
-      padding: 30px 38px 34px;
+    .pulse-live-dot.is-live {
+      background: #059669;
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.18);
     }
 
-    .lead {
-      font-size: 17px;
-      line-height: 1.6;
+    .pulse-date {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .pulse-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .pulse-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 13.8px;
+      line-height: 1.48;
       color: var(--text-body);
-      margin-bottom: 24px;
+      font-weight: 500;
     }
 
-    .notice-box {
-      background: var(--bg-subtle);
+    .pulse-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--steel-600);
+      font-weight: 700;
+    }
+
+    .pulse-footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+
+    .pulse-footer span {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .pulse-footer a {
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--navy-800);
+    }
+
+    .pulse-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Felles seksjonsstil */
+    .section {
+      padding: 48px 0;
+    }
+
+    .section-white {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 26px;
+    }
+
+    .section-eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--steel-600);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 27px;
+      line-height: 1.24;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      color: var(--navy-950);
+      margin-bottom: 8px;
+    }
+
+    .section-desc {
+      font-size: 15.5px;
+      color: var(--text-muted);
+      line-height: 1.56;
+    }
+
+    /* 2. TRE VERDIKORT */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .pillar-card {
+      background: var(--bg-card);
       border: 1px solid var(--border-light);
-      border-left: 3px solid var(--steel-600);
-      border-radius: 0 6px 6px 0;
-      padding: 16px 18px;
-      margin-bottom: 24px;
+      border-radius: 9px;
+      padding: 22px 22px 24px;
     }
 
-    .notice-box p {
+    .pillar-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--steel-600);
+      background: #EEF3F9;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .pillar-card h3 {
+      font-size: 17px;
+      line-height: 1.32;
+      color: var(--navy-900);
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
       font-size: 14.5px;
       color: var(--text-body);
       line-height: 1.55;
     }
 
-    .notice-box strong {
+    /* 3. REDAKSJONELL LESEPRØVE */
+    .sample-shell {
+      max-width: 740px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgba(12, 25, 48, 0.07);
+      overflow: hidden;
+    }
+
+    .sample-mailbar {
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-light);
+      padding: 11px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .sample-mailbar strong {
       color: var(--navy-900);
     }
 
-    .contact-row {
-      padding-top: 20px;
-      border-top: 1px solid var(--border-light);
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      margin-bottom: 24px;
+    .sample-collapsible {
+      position: relative;
+      max-height: 540px;
+      overflow: hidden;
+      padding: 24px 26px 12px;
+      transition: max-height 0.35s ease;
     }
 
-    .contact-label {
-      font-size: 12px;
+    .sample-collapsible.expanded {
+      max-height: 3000px;
+    }
+
+    .sample-fade {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 110px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.96) 72%, #FFFFFF 100%);
+      pointer-events: none;
+    }
+
+    .sample-toggle-bar {
+      padding: 10px 26px 20px;
+      text-align: center;
+      background: #FFFFFF;
+    }
+
+    .btn-toggle-sample {
+      background: var(--bg-subtle);
+      color: var(--navy-800);
+      border: 1px solid var(--border-strong);
+      font-family: var(--sans);
+      font-size: 14px;
       font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn-toggle-sample:hover {
+      background: #EEF3F9;
+      border-color: var(--navy-800);
+    }
+
+    /* Direkte kjøpsutløser i bunnen av leseprøven */
+    .sample-cta-footer {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      padding: 20px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .sample-cta-copy strong {
+      display: block;
+      font-size: 15.5px;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .sample-cta-copy span {
+      font-size: 13px;
+      color: #CBD5E1;
+    }
+
+    .sample-cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-sample-fag {
+      background: var(--vipps-cta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 6px;
+    }
+
+    .btn-sample-fag:hover {
+      background: var(--vipps-cta-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-sample-privat {
+      background: rgba(255, 255, 255, 0.1);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+
+    .btn-sample-privat:hover {
+      background: rgba(255, 255, 255, 0.18);
+      color: #FFFFFF;
+    }
+
+    /* 4. UKERYTMEN: MORGENBRIEFEN + SØNDAGENS DYPANALYSE */
+    .cadence-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .cadence-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 24px 26px;
+    }
+
+    .cadence-card.highlight {
+      background: #FFFFFF;
+      border: 2px solid var(--navy-800);
+      box-shadow: 0 8px 24px rgba(20, 40, 75, 0.06);
+    }
+
+    .cadence-when {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--navy-800);
+      background: #E6EEF8;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .cadence-card h3 {
+      font-size: 20px;
+      color: var(--navy-950);
+      margin-bottom: 8px;
+    }
+
+    .cadence-card p {
+      font-size: 14.8px;
+      color: var(--text-body);
+      margin-bottom: 14px;
+    }
+
+    .cadence-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .cadence-list li {
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .cadence-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--steel-600);
+      font-weight: 800;
+    }
+
+    /* 5. PRISER OG VIPPS-PAKKER */
+    .pricing-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 9px;
+      padding: 14px 18px;
+    }
+
+    .mva-note {
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .mva-note strong {
+      color: var(--navy-900);
+    }
+
+    .billing-toggle {
+      display: inline-flex;
+      background: var(--bg-page);
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .billing-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--sans);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .billing-btn.active {
+      background: var(--navy-800);
+      color: #FFFFFF;
+    }
+
+    .save-pill {
+      display: inline-block;
+      background: var(--green-bg);
+      color: var(--green-text);
+      border: 1px solid var(--green-border);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 4px;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .price-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price-card.featured {
+      border: 2px solid var(--navy-800);
+      box-shadow: 0 12px 30px rgba(20, 40, 75, 0.1);
+      position: relative;
+    }
+
+    .featured-tag {
+      position: absolute;
+      top: -12px;
+      left: 22px;
+      background: var(--vipps-cta);
+      color: #FFFFFF;
+      font-size: 11.5px;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.5px;
+      padding: 3px 10px;
+      border-radius: 4px;
+    }
+
+    .tier-label {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--steel-600);
+      margin-bottom: 6px;
+    }
+
+    .tier-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.48;
+      min-height: 42px;
+      margin-bottom: 16px;
+    }
+
+    .price-box {
+      padding: 14px 0;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      margin-bottom: 16px;
+    }
+
+    .price-line {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .price-num {
+      font-size: 31px;
+      font-weight: 800;
+      color: var(--navy-950);
+      letter-spacing: -0.6px;
+    }
+
+    .price-per {
+      font-size: 14px;
+      font-weight: 600;
       color: var(--text-muted);
     }
 
-    .contact-link {
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--steel-600);
-      text-decoration: none;
-      width: fit-content;
+    .price-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 4px;
+      line-height: 1.45;
     }
 
-    .contact-link:hover {
-      color: var(--steel-700);
+    .tier-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 22px;
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .tier-features li {
+      position: relative;
+      padding-left: 18px;
+      line-height: 1.48;
+    }
+
+    .tier-features li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: var(--steel-600);
+      font-weight: 800;
+    }
+
+    .btn-tier {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 12px 16px;
+      border-radius: 7px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-tier-vipps {
+      background: var(--vipps-cta);
+      color: #FFFFFF;
+      border: 1px solid var(--vipps-cta);
+    }
+
+    .btn-tier-vipps:hover {
+      background: var(--vipps-cta-hover);
+      border-color: var(--vipps-cta-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-tier-navy {
+      background: var(--navy-800);
+      color: #FFFFFF;
+      border: 1px solid var(--navy-800);
+    }
+
+    .btn-tier-navy:hover {
+      background: var(--navy-950);
+      border-color: var(--navy-950);
+      color: #FFFFFF;
+    }
+
+    .btn-tier-outline {
+      background: #FFFFFF;
+      color: var(--navy-800);
+      border: 1px solid var(--navy-800);
+    }
+
+    .btn-tier-outline:hover {
+      background: var(--bg-subtle);
+      color: var(--navy-950);
+    }
+
+    .vipps-compliance-box {
+      margin-top: 18px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-left: 4px solid var(--steel-500);
+      border-radius: 8px;
+      padding: 16px 20px;
+      font-size: 13.5px;
+      color: var(--text-body);
+      line-height: 1.58;
+    }
+
+    .vipps-compliance-box strong {
+      color: var(--navy-950);
+    }
+
+    /* 6. FAQ + REDAKTØRERKLÆRING */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .faq-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 20px 22px;
+    }
+
+    .faq-card h3 {
+      font-size: 15.5px;
+      color: var(--navy-950);
+      margin-bottom: 6px;
+    }
+
+    .faq-card p {
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.55;
+    }
+
+    .editorial-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--navy-800);
+      border-radius: 9px;
+      padding: 26px 30px;
+    }
+
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 18px;
+    }
+
+    .editorial-item h3 {
+      font-size: 15px;
+      color: var(--navy-950);
+      margin-bottom: 5px;
+    }
+
+    .editorial-item p {
+      font-size: 13.8px;
+      color: var(--text-body);
+      line-height: 1.55;
+    }
+
+    /* 7. FOOTER */
+    .site-footer {
+      background: var(--navy-900);
+      color: #CBD5E1;
+      padding: 40px 0 48px;
+      border-top: 3px solid var(--steel-400);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 28px;
+      font-size: 13.5px;
+      line-height: 1.62;
+    }
+
+    .footer-grid h3 {
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 10px;
+    }
+
+    .footer-grid a {
+      color: #93C5FD;
+      text-decoration: none;
+    }
+
+    .footer-grid a:hover {
+      color: #FFFFFF;
       text-decoration: underline;
     }
 
-    .card-footer {
-      padding-top: 18px;
-      border-top: 1px solid var(--border-light);
+    .footer-list {
+      list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      font-size: 13px;
-      color: var(--text-muted);
+      gap: 6px;
     }
 
-    .editor-line {
-      font-weight: 600;
-      color: var(--text-main);
+    .todo-pill {
+      display: inline-block;
+      background: var(--todo-bg);
+      color: var(--todo-text);
+      border: 1px solid var(--todo-border);
+      font-weight: 700;
+      font-size: 11.5px;
+      padding: 1px 6px;
+      border-radius: 4px;
     }
 
-    @media (max-width: 520px) {
-      .top-meta {
-        padding: 10px 22px;
+    .footer-bottom {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(203, 213, 225, 0.16);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #94A3B8;
+    }
+
+    /* Fast kjøpslinje nederst på mobil ved scrolling */
+    .mobile-sticky-bar {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .topbar-nav {
+        display: none;
       }
-      .card-body {
-        padding: 24px 22px 26px;
+
+      .hero-grid,
+      .pillars-grid,
+      .cadence-grid,
+      .pricing-grid,
+      .faq-grid,
+      .editorial-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
       }
-      .lead {
-        font-size: 16px;
+
+      .hero-title {
+        font-size: 28px;
+      }
+
+      .tier-desc {
+        min-height: 0;
+      }
+
+      .price-card.featured {
+        order: -1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .banner-inner img {
+        max-height: 92px;
+      }
+
+      .hero-section {
+        padding: 20px 0 28px;
+      }
+
+      .hero-title {
+        font-size: 25px;
+      }
+
+      .hero-lead {
+        font-size: 15.5px;
+      }
+
+      .hero-cta-group {
+        flex-direction: column;
+      }
+
+      .btn-vipps-primary,
+      .btn-secondary-hero {
+        width: 100%;
+      }
+
+      .sample-collapsible {
+        padding: 18px 16px 10px;
+      }
+
+      .sample-cta-footer {
+        padding: 18px 16px;
+      }
+
+      .sample-cta-buttons,
+      .btn-sample-fag,
+      .btn-sample-privat {
+        width: 100%;
+        text-align: center;
+      }
+
+      .editorial-box {
+        padding: 22px 18px;
+      }
+
+      .site-footer {
+        padding-bottom: 92px;
+      }
+
+      .mobile-sticky-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 95;
+        background: rgba(12, 25, 48, 0.98);
+        border-top: 2px solid var(--steel-400);
+        padding: 10px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        transform: translateY(110%);
+        transition: transform 0.22s ease;
+      }
+
+      .mobile-sticky-bar.visible {
+        transform: translateY(0);
+      }
+
+      .mobile-sticky-copy {
+        color: #FFFFFF;
+        font-size: 12.5px;
+        line-height: 1.3;
+      }
+
+      .mobile-sticky-copy strong {
+        display: block;
+        font-size: 13.5px;
+      }
+
+      .mobile-sticky-copy span {
+        color: #CBD5E1;
+      }
+
+      .mobile-sticky-btn {
+        background: var(--vipps-cta);
+        color: #FFFFFF;
+        text-decoration: none;
+        font-size: 13.5px;
+        font-weight: 700;
+        padding: 9px 14px;
+        border-radius: 6px;
+        white-space: nowrap;
       }
     }
   </style>
 </head>
 <body>
-  <main class="card" role="main">
-    <div class="card-banner">
-      <img src="assets/morgenbriefen-header.png" alt="Morgenbriefen – 0600 | Verden i klartekst">
-    </div>
 
-    <div class="top-meta">
-      <span class="domain-label">0600.no</span>
-      <span class="pilot-pill"><span class="pilot-dot" aria-hidden="true"></span>Lukket prøveutgave</span>
-    </div>
+  <!-- Kompakt topplinje -->
+  <header class="site-topbar">
+    <div class="topbar-inner">
+      <a href="./" class="brand-link" aria-label="Morgenbriefen 0600.no forside">
+        <span class="brand-mark">0600</span>
+        <span class="brand-text-wrap">
+          <span class="brand-title">Morgenbriefen</span>
+          <span class="brand-domain">0600.no</span>
+        </span>
+      </a>
 
-    <div class="card-body">
-      <p class="lead">
-        Daglig, redaktørstyrt analyse av internasjonal politikk, sikkerhet og geoøkonomi – ferdig lest på fire minutter før arbeidsdagen starter.
-      </p>
+      <nav class="topbar-nav" aria-label="Hovedmeny">
+        <a href="#leseprove">Leseprøve</a>
+        <a href="#ukerytme">Dypanalyse</a>
+        <a href="#priser">Priser</a>
+        <a href="#redaktorerklaring">Redaktørerklæring</a>
+        <a href="vilkar.html">Vilkår</a>
+      </nav>
 
-      <div class="notice-box">
-        <p>
-          <strong>Morgenbriefen sendes foreløpig ut til en begrenset leserkrets.</strong>
-          Nye mottakere tas inn etter invitasjon eller ved direkte henvendelse til redaksjonen.
-        </p>
+      <div class="topbar-actions">
+        <a href="https://konto.0600.no/" class="btn-login" data-account-login>Logg inn</a>
+        <a href="#priser" class="btn-top-cta">Abonner</a>
       </div>
-
-      <div class="contact-row">
-        <span class="contact-label">Redaksjon og henvendelser</span>
-        <a class="contact-link" href="mailto:halvor@0600.no?subject=Morgenbriefen%20(0600.no)">halvor@0600.no</a>
-      </div>
-
-      <footer class="card-footer">
-        <span class="editor-line">Ansvarlig redaktør: Halvor Bruun · Oslo</span>
-        <span>Redaktørstyrt overblikk fra utvalgte internasjonale og nordiske fagkilder · Hverdager kl. 06:00</span>
-      </footer>
     </div>
+  </header>
+
+  <!-- Visuell profilstripe -->
+  <div class="banner-strip">
+    <div class="banner-inner">
+      <img src="assets/morgenbriefen-header.png" alt="Morgenbriefen – 0600 | Verden i klartekst" width="1216" height="320">
+    </div>
+  </div>
+
+  <main role="main">
+
+    <!-- 1. HERO -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Klar i innboksen før kl. 06.00 – lest på fire minutter</span>
+            </div>
+
+            <h1 class="hero-title">Verden i klartekst før arbeidsdagen og morgenmøtet starter.</h1>
+
+            <p class="hero-lead">
+              Kildekritisk morgenanalyse av internasjonal politikk, sikkerhet og geoøkonomi. Du får et klart skille mellom fakta og vurdering, satt inn i norsk kontekst og med direktelenker til åpne primærkilder.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#priser" class="btn-vipps-primary" id="heroPrimaryCta">Se pakker og bestill med Vipps (fra 79 kr/mnd) →</a>
+              <a href="#leseprove" class="btn-secondary-hero">Se leseprøve ↓</a>
+            </div>
+
+            <div class="trust-strip">
+              <span><b class="trust-check">✓</b> Betal med Vipps uten kortnummer</span>
+              <span><b class="trust-check">✓</b> Ingen bindingstid (0 % MVA)</span>
+              <span><b class="trust-check">✓</b> Redaktør <a href="https://www.linkedin.com/in/halvorbruun/" target="_blank" rel="noopener noreferrer">Halvor Bruun</a></span>
+            </div>
+          </div>
+
+          <!-- Dynamisk «I dagens utgave»-kort (oppdateres automatisk fra dagens-utgave.json) -->
+          <aside class="pulse-card" aria-labelledby="pulseHeading">
+            <div class="pulse-header">
+              <span class="pulse-badge" id="pulseHeading">
+                <span class="pulse-live-dot" id="pulseDot" aria-hidden="true"></span>
+                <span id="pulseBadgeText">Fra redaksjonsradaren</span>
+              </span>
+            </div>
+            <div class="pulse-date" id="pulseDate">Eksempel fra siste dekning · Hverdager før kl. 06.00</div>
+
+            <ul class="pulse-list" id="pulseList">
+              <li>Tysk opinion under 50 % for militær Ukraina-støtte – økt press på nordisk og europeisk forsvarsfinansiering</li>
+              <li>Skjerpede OFAC-sanksjoner mot skyggeflåte og oljehandel – konsekvenser for norsk skipsfart og forsikring</li>
+              <li>NSM-varsel om API-sårbarheter i skytjenester rettet mot nordisk energiinfrastruktur</li>
+            </ul>
+
+            <div class="pulse-footer">
+              <span>Klar før kl. 06.00 – lest på fire minutter</span>
+              <a href="#leseprove">Gå til leseprøven ↓</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HVORFOR MORGENBRIEFEN -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Redaksjonell metode</div>
+          <h2 class="section-title">For rådgivere, ledere og lesere som trenger oversikt uten tabloidstøy</h2>
+          <p class="section-desc">
+            Morgenbriefen samler og kildevurderer døgnets viktigste hendelser fra utvalgte åpne internasjonale og nordiske fagmedier, allmennkringkastere og tenketanker.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">1 · Kildekritikk</span>
+            <h3>Klart skille mellom fakta, vurdering og partsutsagn</h3>
+            <p>
+              Fakta bygger på åpne primær- og kvalitetskilder. Vurderinger fra tenketanker knyttes tydelig til avsenderen, og partsutsagn får aldri stå alene som fakta.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag">2 · Norsk kontekst</span>
+            <h3>Fra globale skifter til nordiske konsekvenser</h3>
+            <p>
+              Vi prioriterer utviklingstrekk som påvirker europeisk sikkerhet, energiforsyning, maritim logistikk, sanksjonsregimer, kritisk teknologi og handel – vurdert for norske forhold.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag">3 · Klar før kl. 06.00</span>
+            <h3>Tre faste lesedybder på fire minutter</h3>
+            <p>
+              Start med <em>Dagens overblikk</em> på 60 sekunder, les analysen av døgnets to viktigste <em>Hovedlinjer</em>, og avslutt med sektorblikk og sjekklisten <em>Å følge med på</em>. Hver sak har direktelenke til originalkilden.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. AUTENTISK LESEPRØVE (KUN ÅPNE KILDER) -->
+    <section class="section section-white" id="leseprove">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Redaksjonell leseprøve</div>
+          <h2 class="section-title">Slik ser Morgenbriefen ut i innboksen din</h2>
+          <p class="section-desc">
+            Autentisk eksempel på struktur, kildehenvisninger og adskilt vurdering basert på åpne kilder.
+          </p>
+        </div>
+
+        <div class="sample-shell">
+          <div class="sample-mailbar">
+            <span>Fra: <strong>Morgenbriefen &lt;redaksjonen@0600.no&gt;</strong></span>
+            <span>Levert før kl. 06.00 · Lesetid: ca. 4 min</span>
+          </div>
+
+          <div id="sampleCollapsible" class="sample-collapsible">
+            <div style="font-size: 15px; line-height: 1.56; color: #1a1a1a;">
+              <div style="margin: 0 0 18px 0; padding-bottom: 12px; border-bottom: 2px solid #14284B; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+                <div>
+                  <div style="font-size: 24px; font-weight: 800; color: #14284B; letter-spacing: -0.5px;">Morgenbriefen</div>
+                  <div style="font-size: 13px; color: #555555;">Utenriks, sikkerhet og geoøkonomi · Mandag–fredag før kl. 06.00</div>
+                </div>
+                <div style="font-size: 12.5px; font-weight: 700; color: #64748B;">Leseprøve · 0600.no</div>
+              </div>
+
+              <!-- Dagens overblikk -->
+              <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-left: 4px solid #14284B; border-radius: 4px; padding: 14px 16px; margin: 0 0 16px 0;">
+                <div style="font-size: 11.5px; font-weight: 800; color: #14284B; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 7px;">Dagens overblikk</div>
+                <p style="margin: 0 0 10px 0; font-size: 14.8px; line-height: 1.58; color: #1A202C;">En meningsmåling fra den tyske Körber-stiftelsen viser at det ikke lenger er flertall i Tyskland for militær støtte til Ukraina – et skifte som påvirker handlingsrommet for europeisk forsvarsfinansiering.</p>
+                <p style="margin: 0 0 10px 0; font-size: 14.8px; line-height: 1.58; color: #1A202C;">Parallelt strammer USAs finansdepartement (OFAC) inn sanksjonene mot skyggeflåte og oljehandel i Gulfen og Øst-Asia, mens norske sikkerhetsmyndigheter varsler om API-sårbarheter rettet mot energisektoren.</p>
+                <p style="margin: 0; padding-top: 8px; border-top: 1px solid #E2E8F0; font-size: 13px; color: #475569;"><b>Dekning i utgaven:</b> Europeisk sikkerhetsarkitektur, maritime sanksjonsregimer og beskyttelse av nordisk energiinfrastruktur.</p>
+              </div>
+
+              <!-- Redaktørens blikk -->
+              <div style="background-color: #FEFBF3; border: 1px solid #EAD8B1; border-left: 4px solid #9A6B16; border-radius: 4px; padding: 12px 15px; margin: 0 0 22px 0;">
+                <div style="font-size: 11px; font-weight: 800; color: #7C530D; text-transform: uppercase; letter-spacing: 0.7px; margin-bottom: 4px;">Redaktørens blikk · Halvor Bruun</div>
+                <p style="margin: 0; font-size: 14px; line-height: 1.55; color: #3D2E10;">Se tallene fra Körber-stiftelsen i sammenheng med varslene om sårbarheter i kritisk energiinfrastruktur: For norske beslutningstakere illustrerer bildet hvor direkte tysk opinion og europeisk byrdefordeling henger sammen med vår egen forsyningssikkerhet.</p>
+              </div>
+
+              <h3 style="font-size: 18px; color: #14284B; border-bottom: 2px solid #14284B; padding-bottom: 5px; margin: 20px 0 14px 0; font-weight: 800;">Hovedlinjer</h3>
+
+              <div style="margin: 0 0 22px 0;">
+                <p style="font-size: 16.5px; font-weight: 800; line-height: 1.35; color: #14284B; margin: 0 0 6px 0;">Tysk flertall vil ikke lenger støtte Ukraina militært</p>
+                <p style="margin: 0 0 8px 0; font-size: 14.8px; line-height: 1.58; color: #2D3748;">I Tyskland har andelen som støtter militær hjelp til Ukraina, falt fra 59 prosent til 46 prosent, ifølge Körber-stiftelsens utenrikspolitiske rapport omtalt av Sveriges Radio (Ekot).</p>
+                <p style="margin: 0 0 8px 0; font-size: 14.4px; line-height: 1.55; color: #14284B;"><b>Vurdering:</b> Når støtten i Europas største økonomi faller under 50 prosent, snevres det innenrikspolitiske handlingsrommet i Berlin inn for nye støttepakker. For nordiske og baltiske allierte øker dette forventningen om egenfinansiering og regionalt forsvarsansvar.</p>
+                <div style="font-size: 12.5px; color: #64748B;">Kilde: <a href="https://www.sverigesradio.se/artikel/9348598" target="_blank" rel="noopener noreferrer" style="font-weight: 700;">↗ Sveriges Radio Ekot (åpen allmennkringkaster)</a></div>
+              </div>
+
+              <div style="margin: 0 0 22px 0;">
+                <p style="font-size: 16.5px; font-weight: 800; line-height: 1.35; color: #14284B; margin: 0 0 6px 0;">Skjerpede sanksjoner mot skyggeflåte og maritim energihandel</p>
+                <p style="margin: 0 0 8px 0; font-size: 14.8px; line-height: 1.58; color: #2D3748;">Amerikanske sanksjonsmyndigheter (OFAC) har listeført ytterligere finansielle mellommenn og tankskip involvert i omgåelse av oljerestriksjoner, samtidig som europeiske sjøfartsmyndigheter rapporterer økt bruk av avslåtte AIS-signaler i internasjonale streder.</p>
+                <p style="margin: 0 0 8px 0; font-size: 14.4px; line-height: 1.55; color: #14284B;"><b>Vurdering:</b> Sanksjonspresset skyver mer tonnasje over i eldre, svakt forsikrede fartøy. For Norge som kyst- og skipsfartsnasjon skjerper dette både miljøberedskapen langs kysten og aktsomhetskravene for rederier, banker og sjøforsikring.</p>
+                <div style="font-size: 12.5px; color: #64748B;">Primærkilde: <a href="https://ofac.treasury.gov/" target="_blank" rel="noopener noreferrer" style="font-weight: 700;">↗ U.S. Treasury / OFAC (offentlig sanksjonsregister)</a></div>
+              </div>
+
+              <div style="margin: 14px 0 8px 0;">
+                <span style="font-size: 11.5px; font-weight: 800; color: #14284B; background-color: #E2E8F0; padding: 3px 8px; border-radius: 4px;">Norden og kritisk infrastruktur</span>
+              </div>
+              <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #14284B; border-radius: 4px; padding: 11px 14px; margin-bottom: 18px;">
+                <div style="font-size: 14.5px; font-weight: 700; color: #14284B; margin-bottom: 4px;">Skjerpet oppmerksomhet mot API-sårbarheter i energisektoren</div>
+                <div style="font-size: 14px; line-height: 1.52; color: #2D3748; margin-bottom: 5px;">Norske sikkerhetsmyndigheter peker på at skybaserte API-grensesnitt er et prioritert mål for aktører som søker tilgangsdata mot nordiske energiselskaper.</div>
+                <div style="font-size: 12px; color: #64748B;"><a href="https://nsm.no/" target="_blank" rel="noopener noreferrer" style="font-weight: 700;">↗ Nasjonal sikkerhetsmyndighet (offentlig råd)</a></div>
+              </div>
+
+              <h3 style="font-size: 17px; color: #14284B; border-bottom: 2px solid #14284B; padding-bottom: 5px; margin: 20px 0 10px 0; font-weight: 800;">Å følge med på</h3>
+              <p style="margin: 0 0 6px 0; font-size: 14px; color: #2D3748;">▪ Forhandlingene i Forbundsdagen om tysk forsvarsfinansiering i lys av Körber-rapporten.</p>
+              <p style="margin: 0 0 6px 0; font-size: 14px; color: #2D3748;">▪ Oppdaterte etterlevelseskrav for europeisk sjøforsikring og havnekontroll i Østersjøen og Nordsjøen.</p>
+              <p style="margin: 0 0 12px 0; font-size: 14px; color: #2D3748;">▪ Tilsyn og skjerpede sikkerhetskrav for digital styring i nordisk kraftforsyning.</p>
+
+              <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid #E2E8F0; font-size: 12px; color: #64748B; text-align: center;">
+                <strong>Kuratert og kvalitetssikret av ansvarlig redaktør Halvor Bruun</strong> · Morgenbriefen (0600.no)
+              </div>
+            </div>
+
+            <div id="sampleFade" class="sample-fade"></div>
+          </div>
+
+          <div class="sample-toggle-bar">
+            <button type="button" id="toggleSampleBtn" class="btn-toggle-sample">Vis hele leseprøven ↓</button>
+          </div>
+
+          <!-- Konverteringsutløser i bunnen av leseprøven -->
+          <div class="sample-cta-footer">
+            <div class="sample-cta-copy">
+              <strong>Klar i innboksen før kl. 06.00 – lest på fire minutter</strong>
+              <span>0 % MVA · Ingen bindingstid · Bestill med Vipps på konto.0600.no</span>
+            </div>
+            <div class="sample-cta-buttons">
+              <a href="https://konto.0600.no/?plan=fag&amp;periode=mnd" class="btn-sample-fag" data-checkout-link data-plan="fag">Bestill Fag / Arbeidsgiver (149 kr/mnd) →</a>
+              <a href="https://konto.0600.no/?plan=privat&amp;periode=mnd" class="btn-sample-privat" data-checkout-link data-plan="privat">Bestill Privat (79 kr/mnd) →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. UKERYTMEN: DAGLIG RADAR + SØNDAGENS DYPANALYSE -->
+    <section class="section" id="ukerytme">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">To formater – én sammenhengende arbeidsuke</div>
+          <h2 class="section-title">Daglig overblikk før kl. 06.00. Strategisk analyse søndag kl. 18.00.</h2>
+          <p class="section-desc">
+            Morgenbriefen oppdaterer deg på fire minutter hver hverdag. Søndagens Ukentlig Dypanalyse trekker de lengre strategiske linjene før en ny arbeidsuke starter.
+          </p>
+        </div>
+
+        <div class="cadence-grid">
+          <article class="cadence-card">
+            <span class="cadence-when">Mandag–fredag før kl. 06.00 · Alle abonnementer</span>
+            <h3>Morgenbriefen</h3>
+            <p>
+              Konsentrert morgenanalyse på e-post – klar til å leses på mobil eller PC før arbeidsdagen og morgenmøtet starter.
+            </p>
+            <ul class="cadence-list">
+              <li>Dagens overblikk på 60 sekunder og Redaktørens blikk</li>
+              <li>Døgnets to viktigste skifter med egen realpolitisk vurdering</li>
+              <li>Sektorblikk, sjekklisten «Å følge med på» og direktelenker til primærkilder</li>
+            </ul>
+          </article>
+
+          <article class="cadence-card highlight">
+            <span class="cadence-when">Hver søndag kl. 18.00 · Inkludert i Fag / Arbeidsgiver og Avdelingsavtale</span>
+            <h3>Ukentlig Dypanalyse (A4-PDF)</h3>
+            <p>
+              Ukens viktigste utviklingstrekk samles og kryssjekkes i et utskriftsvennlig strategisk notat (A4-PDF) – klart til søndagskvelden eller mandagens ledermøte.
+            </p>
+            <ul class="cadence-list">
+              <li>Strategisk frempek 30–90 dager frem i tid med konkret milepælskalender</li>
+              <li>Samspill mellom stormakter (USA, Kina, EU) og regionale vippestater</li>
+              <li>Tidlige signaler som ennå ikke preger vanlig norsk nyhetsdekning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRISER OG ABONNEMENT -->
+    <section class="section section-white" id="priser">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Åpne og forutsigbare priser</div>
+          <h2 class="section-title">Velg abonnement – bestill med Vipps uten bindingstid</h2>
+          <p class="section-desc">
+            Alle priser er i norske kroner med <strong>0 % MVA</strong> (fritatt etter merverdiavgiftsloven § 6-1 for redaktørstyrte elektroniske nyhetsmedier).
+          </p>
+        </div>
+
+        <div class="pricing-toolbar">
+          <div class="mva-note">
+            <strong>Betaling med Vipps:</strong> Du slipper å taste inn kortnummer, og du kan avslutte avtalen når som helst i Vipps-appen eller på Min side.
+          </div>
+          <div class="billing-toggle" role="group" aria-label="Velg månedlig eller årlig betaling">
+            <button type="button" class="billing-btn active" data-billing-btn="mnd">Månedspris</button>
+            <button type="button" class="billing-btn" data-billing-btn="aar">Årspris <span class="save-pill">Spar 2 måneder</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- Pakke 1: Privat -->
+          <article class="price-card">
+            <div>
+              <div class="tier-label">Privat</div>
+              <p class="tier-desc">For privatlesere som betaler selv og vil starte arbeidsdagen godt orientert.</p>
+
+              <div class="price-box">
+                <div class="price-line">
+                  <span class="price-num" id="priceNumPrivat">79 kr</span>
+                  <span class="price-per" id="pricePerPrivat">/ måned</span>
+                </div>
+                <div class="price-sub" id="priceSubPrivat">
+                  Årspris: 790 kr/år (ca. 66 kr/mnd – betal for 10 måneder, få 12) · 0 % MVA.
+                </div>
+              </div>
+
+              <ul class="tier-features">
+                <li>Morgenbriefen klar i innboksen før kl. 06.00 mandag–fredag</li>
+                <li>Direktelenker til åpne primær- og fagkilder i hver sak</li>
+                <li>Passordfri innlogging på Min side (konto.0600.no)</li>
+                <li>Vipps Faste betalinger uten bindingstid</li>
+              </ul>
+            </div>
+
+            <a href="https://konto.0600.no/?plan=privat&amp;periode=mnd" class="btn-tier btn-tier-navy" data-checkout-link data-plan="privat" id="ctaPrivat">Bestill Privat med Vipps →</a>
+          </article>
+
+          <!-- Pakke 2: Fag / Arbeidsgiver (Fremhevet) -->
+          <article class="price-card featured">
+            <span class="featured-tag">Anbefalt for jobb</span>
+            <div>
+              <div class="tier-label">Fag / Arbeidsgiver</div>
+              <p class="tier-desc">For rådgivere, ledere og fagfolk som trenger full ukesdekning og bilag til utgiftsføring på jobb.</p>
+
+              <div class="price-box">
+                <div class="price-line">
+                  <span class="price-num" id="priceNumFag">149 kr</span>
+                  <span class="price-per" id="pricePerFag">/ måned</span>
+                </div>
+                <div class="price-sub" id="priceSubFag">
+                  Årspris: 1 490 kr/år (ca. 124 kr/mnd – betal for 10 måneder, få 12) · 0 % MVA.
+                </div>
+              </div>
+
+              <ul class="tier-features">
+                <li>Alt i Privat: Morgenbriefen før kl. 06.00 mandag–fredag</li>
+                <li><strong>Ukentlig Dypanalyse (A4-PDF)</strong> hver søndag kl. 18.00 med 30–90 dagers frempek</li>
+                <li><strong>Spesifisert regnskapsbilag</strong> klart for utleggsrefusjon hos arbeidsgiver</li>
+                <li>Vipps Faste betalinger uten bindingstid</li>
+              </ul>
+            </div>
+
+            <a href="https://konto.0600.no/?plan=fag&amp;periode=mnd" class="btn-tier btn-tier-vipps" data-checkout-link data-plan="fag" id="ctaFag">Bestill Fag / Arbeidsgiver med Vipps →</a>
+          </article>
+
+          <!-- Pakke 3: Avdelingsavtale -->
+          <article class="price-card">
+            <div>
+              <div class="tier-label">Avdelingsavtale</div>
+              <p class="tier-desc">For ledergrupper, organisasjoner, forbund, etater og bedrifter som ønsker felles faktura.</p>
+
+              <div class="price-box">
+                <div class="price-line">
+                  <span class="price-num" id="priceNumOrg">2 490 kr</span>
+                  <span class="price-per" id="pricePerOrg">/ måned</span>
+                </div>
+                <div class="price-sub" id="priceSubOrg">
+                  Inntil 10 mottakere · 0 % MVA (mval. § 6-1).<br>
+                  Inntil 25 mottakere: 3 990 kr/mnd · EHF- eller PDF-faktura.
+                </div>
+              </div>
+
+              <ul class="tier-features">
+                <li>Morgenbriefen før kl. 06.00 mandag–fredag til hele avdelingen eller ledergruppen</li>
+                <li><strong>Ukentlig Dypanalyse (A4-PDF)</strong> hver søndag kl. 18.00 til alle mottakere</li>
+                <li>Felles faktura på <strong>EHF eller PDF</strong> uten kortutlegg per ansatt</li>
+                <li>Mulighet til å melde inn fagområder og starte med uforpliktende prøveperiode</li>
+              </ul>
+            </div>
+
+            <a href="mailto:faktura@0600.no?cc=halvor@0600.no&amp;subject=Avdelingsavtale%20Morgenbriefen%20(0600.no)&amp;body=Hei%2C%0A%0AVi%20%C3%B8nsker%20tilbud%20eller%20en%20uforpliktende%20pr%C3%B8veperiode%20p%C3%A5%20Morgenbriefen%20og%20Ukentlig%20Dypanalyse%20for%20v%C3%A5r%20virksomhet.%0A%0AVirksomhet%20%2F%20organisasjon%3A%20%0AAntall%20mottakere%20(inntil%2010%20eller%2025)%3A%20%0AKontaktperson%20og%20telefon%3A%20" class="btn-tier btn-tier-outline">Be om uforpliktende team-prøve (e-post) →</a>
+          </article>
+
+        </div>
+
+        <div class="vipps-compliance-box">
+          <strong>Slik fungerer betaling, oppsigelse og angrerett</strong><br>
+          <strong>Betaling:</strong> Enkeltabonnementer (<em>Privat</em> og <em>Fag / Arbeidsgiver</em>) bestilles og administreres selvbetjent på <a href="https://konto.0600.no/" data-account-login>konto.0600.no</a>. Beløpet trekkes forskuddsvis per måned eller år via <strong>Vipps Faste betalinger</strong>.<br>
+          <strong>Ingen bindingstid:</strong> Du kan når som helst si opp avtalen i Vipps-appen, på Min side (<a href="https://konto.0600.no/" data-account-login>konto.0600.no</a>) eller på e-post til <a href="mailto:redaksjonen@0600.no">redaksjonen@0600.no</a> – senest dagen før neste trekkdato.<br>
+          <strong>Angrerett:</strong> Ved kjøp av løpende digitale nyhetsleveranser med umiddelbar oppstart bortfaller angreretten når leveringen har begynt etter ditt uttrykkelige forhåndssamtykke i bestillingsløpet (jf. angrerettloven § 22 bokstav n). Se fullstendige <a href="vilkar.html">salgs- og abonnementsvilkår</a>.
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SPØRSMÅL OG SVAR + REDAKTØRERKLÆRING -->
+    <section class="section" id="sporsmal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Vilkår i klartekst</div>
+          <h2 class="section-title">Ofte stilte spørsmål</h2>
+        </div>
+
+        <div class="faq-grid">
+          <article class="faq-card">
+            <h3>Hvordan avslutter eller endrer jeg abonnementet?</h3>
+            <p>Det er ingen bindingstid. Du finner avtalen under «Faste betalinger» i Vipps-appen og kan avslutte den der, på Min side (konto.0600.no) eller på e-post til <a href="mailto:redaksjonen@0600.no">redaksjonen@0600.no</a> – senest dagen før neste trekkdato.</p>
+          </article>
+
+          <article class="faq-card">
+            <h3>Kan jeg utgiftsføre abonnementet på jobb eller betale med EHF?</h3>
+            <p>Ja. Med Fag / Arbeidsgiver (149 kr/mnd) får du spesifisert regnskapsbilag fra norsk foretak (org.nr. 821 081 742, 0 % MVA etter merverdiavgiftsloven § 6-1), klart til utleggsrefusjon. Er dere flere på arbeidsplassen, kan dere bestille Avdelingsavtale med EHF- eller PDF-faktura via <a href="mailto:faktura@0600.no">faktura@0600.no</a>.</p>
+          </article>
+
+          <article class="faq-card">
+            <h3>Hvem står bak Morgenbriefen, og hvordan brukes språkteknologi?</h3>
+            <p>Morgenbriefen utgis og kvalitetssikres av ansvarlig redaktør Halvor Bruun i Oslo. Redaksjonen bruker språkteknologi som verktøy til kildesøk og tekstutkast over åpne primær- og fagkilder. Alle saker kontrolleres redaksjonelt, har klikkbare kildelenker og skiller klart mellom fakta og vurdering.</p>
+          </article>
+
+          <article class="faq-card">
+            <h3>Bruker dere sporingskapsler, eller deler dere e-postadressen min med andre?</h3>
+            <p>Nei. Forsiden 0600.no setter ingen informasjonskapsler for sporing, analyse eller annonser, og vi deler aldri abonnentlister med tredjeparter. Les mer i <a href="personvern.html">personvernerklæringen</a>.</p>
+          </article>
+        </div>
+
+        <!-- Redaktørerklæring -->
+        <div id="redaktorerklaring" class="editorial-box">
+          <div class="section-eyebrow">Publisistisk grunnlag og redaktøransvar</div>
+          <h2 class="section-title" style="font-size: 23px;">Redaktørerklæring</h2>
+          <p style="font-size: 14.8px; color: var(--text-body); max-width: 800px;">
+            Morgenbriefen (0600.no) og Ukentlig Dypanalyse utgis av <strong>BRUUNSRESEPT HALVOR BRUUN</strong> (org.nr. 821 081 742) som et uavhengig, redaktørstyrt elektronisk nyhets- og aktualitetsmedium med overveiende tekstbasert journalistisk formidling og analyse (jf. merverdiavgiftsloven § 6-1).
+          </p>
+
+          <div class="editorial-grid">
+            <div class="editorial-item">
+              <h3>1. Ansvarlig redaktør og uavhengighet</h3>
+              <p><strong>Halvor Bruun</strong> er ansvarlig redaktør og har det fulle redaksjonelle ansvaret for alt publisert innhold. Publikasjonen redigeres etter <strong>Redaktørplakaten</strong> og pressens etiske normer (<strong>Vær Varsom-plakaten</strong>), er partipolitisk uavhengig og inneholder verken betalte omtaler eller annonser.</p>
+            </div>
+
+            <div class="editorial-item">
+              <h3>2. Kildekritikk og bruk av språkteknologi</h3>
+              <p>Redaksjonen bruker språkteknologi til kildeinnsamling og tekstutkast innenfor et fast, redaktørvalgt utvalg åpne internasjonale og nordiske fagkilder, allmennkringkastere og tenketanker. Kildene vektes i tre nivåer – bærende fakta, faglig kontekst og partsutsagn – og alle saker har direktelenke til primærkildene.</p>
+            </div>
+
+            <div class="editorial-item">
+              <h3>3. Skille mellom fakta og vurdering</h3>
+              <p>Opplysninger i nyhetsteksten skal ha direkte dekning i oppgitte kilder. Usikre enkeltpåstander merkes med tydelig forbehold og kildehenvisning. Redaksjonens egen realpolitiske analyse holdes klart adskilt i egne vurderingsavsnitt.</p>
+            </div>
+
+            <div class="editorial-item">
+              <h3>4. Rutine for feilretting og tilsvar</h3>
+              <p>Faktiske feil, manglende forbehold eller misvisende gjengivelser rettes så raskt som mulig i neste utgave og i arkivet. Henvendelser om feilretting, kildegrunnlag eller tilsvar sendes til ansvarlig redaktør på <a href="mailto:halvor@0600.no">halvor@0600.no</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
+
+  <!-- 7. JURIDISK BUNNTEKST -->
+  <footer id="kontakt" class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Utgiver og selskapsopplysninger</h3>
+          <p>
+            <strong>BRUUNSRESEPT HALVOR BRUUN</strong><br>
+            Organisasjonsnummer: <strong>821 081 742</strong><br>
+            Ansvarlig redaktør: <a href="https://www.linkedin.com/in/halvorbruun/" target="_blank" rel="noopener noreferrer">Halvor Bruun (LinkedIn)</a><br>
+            Forretningsadresse: Lusetjernveien 80, 1253 Oslo<br>
+            Telefon: <a href="tel:+4791807647">918 07 647</a>
+          </p>
+        </div>
+
+        <div>
+          <h3>Kontakt og kundeservice</h3>
+          <ul class="footer-list">
+            <li>Redaksjon og tilsvar: <a href="mailto:halvor@0600.no">halvor@0600.no</a></li>
+            <li>Abonnement og oppsigelse: <a href="mailto:redaksjonen@0600.no">redaksjonen@0600.no</a></li>
+            <li>Avdelingsavtale og EHF-faktura: <a href="mailto:faktura@0600.no">faktura@0600.no</a></li>
+            <li>Min side og innlogging: <a href="https://konto.0600.no/" data-account-login>konto.0600.no</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Vilkår og dokumentasjon</h3>
+          <ul class="footer-list">
+            <li><a href="vilkar.html">Salgs- og abonnementsvilkår</a></li>
+            <li><a href="personvern.html">Personvernerklæring (GDPR · Ingen sporingskapsler)</a></li>
+            <li><a href="#redaktorerklaring">Redaktørerklæring (0 % MVA, mval. § 6-1)</a></li>
+            <li><a href="#priser">Priser og Avdelingsavtale</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026–2027 Morgenbriefen (0600.no) · BRUUNSRESEPT HALVOR BRUUN (org.nr. 821 081 742)</span>
+        <span>Klar i innboksen før kl. 06.00 mandag–fredag · Oslo, Norge</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slank mobil-handlingslinje ved scrolling -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" aria-label="Hurtigvalg for abonnement">
+    <div class="mobile-sticky-copy">
+      <strong>Klar før kl. 06.00 – lest på fire minutter</strong>
+      <span>Fra 79 kr/mnd med Vipps · Ingen bindingstid</span>
+    </div>
+    <a href="#priser" class="mobile-sticky-btn">Se priser →</a>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* Konfigurasjonsbryter for overgangen til Vipps på konto.0600.no */
+      var SALES_CONFIG = {
+        accountBaseUrl: 'https://konto.0600.no/',
+        checkoutPath: '',
+        currentPeriod: 'mnd'
+      };
+
+      /* 1. Cookiefri, sikker videresending av kilde-/UTM-parametere fra LinkedIn og Facebook */
+      function getSafeSourceParams() {
+        var allowedKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'kilde', 'ref'];
+        var safeTagPattern = /^[a-zA-Z0-9._-]{1,64}$/;
+        var incoming;
+        try {
+          incoming = new URLSearchParams(window.location.search);
+        } catch (err) {
+          return [];
+        }
+        var pairs = [];
+        for (var i = 0; i < allowedKeys.length; i++) {
+          var key = allowedKeys[i];
+          var val = incoming.get(key);
+          if (val && safeTagPattern.test(val)) {
+            pairs.push([key, val]);
+          }
+        }
+        return pairs;
+      }
+
+      var sourcePairs = getSafeSourceParams();
+
+      function buildCheckoutUrl(plan, period) {
+        var base = SALES_CONFIG.accountBaseUrl.replace(/\/+$/, '') + '/' + SALES_CONFIG.checkoutPath.replace(/^\/+/, '');
+        var params = new URLSearchParams();
+        params.set('plan', plan);
+        params.set('periode', period);
+        for (var i = 0; i < sourcePairs.length; i++) {
+          params.set(sourcePairs[i][0], sourcePairs[i][1]);
+        }
+        return base + '?' + params.toString();
+      }
+
+      function refreshCheckoutLinks() {
+        var links = document.querySelectorAll('[data-checkout-link]');
+        for (var i = 0; i < links.length; i++) {
+          var plan = links[i].getAttribute('data-plan') || 'fag';
+          links[i].setAttribute('href', buildCheckoutUrl(plan, SALES_CONFIG.currentPeriod));
+        }
+      }
+
+      refreshCheckoutLinks();
+
+      /* 2. Månedspris / Årspris-veksler */
+      var billingBtns = document.querySelectorAll('[data-billing-btn]');
+      var numPrivat = document.getElementById('priceNumPrivat');
+      var perPrivat = document.getElementById('pricePerPrivat');
+      var subPrivat = document.getElementById('priceSubPrivat');
+      var numFag = document.getElementById('priceNumFag');
+      var perFag = document.getElementById('pricePerFag');
+      var subFag = document.getElementById('priceSubFag');
+      var numOrg = document.getElementById('priceNumOrg');
+      var perOrg = document.getElementById('pricePerOrg');
+      var subOrg = document.getElementById('priceSubOrg');
+
+      function setBillingPeriod(period) {
+        SALES_CONFIG.currentPeriod = (period === 'aar') ? 'aar' : 'mnd';
+        for (var i = 0; i < billingBtns.length; i++) {
+          var isMatch = billingBtns[i].getAttribute('data-billing-btn') === SALES_CONFIG.currentPeriod;
+          billingBtns[i].classList.toggle('active', isMatch);
+        }
+
+        if (SALES_CONFIG.currentPeriod === 'aar') {
+          numPrivat.textContent = '790 kr';
+          perPrivat.textContent = '/ år (ca. 66 kr/mnd)';
+          subPrivat.textContent = 'Betal for 10 måneder, få 12 · 0 % MVA · Ingen bindingstid.';
+
+          numFag.textContent = '1 490 kr';
+          perFag.textContent = '/ år (ca. 124 kr/mnd)';
+          subFag.textContent = 'Betal for 10 måneder, få 12 · 0 % MVA · Spesifisert bilag inkludert.';
+
+          numOrg.textContent = '24 900 kr';
+          perOrg.textContent = '/ år (ca. 2 075 kr/mnd)';
+          subOrg.textContent = 'Inntil 10 mottakere (betal for 10 måneder, få 12 · 0 % MVA) · Inntil 25 mottakere: 39 900 kr/år.';
+        } else {
+          numPrivat.textContent = '79 kr';
+          perPrivat.textContent = '/ måned';
+          subPrivat.textContent = 'Årspris: 790 kr/år (ca. 66 kr/mnd – betal for 10 måneder, få 12) · 0 % MVA.';
+
+          numFag.textContent = '149 kr';
+          perFag.textContent = '/ måned';
+          subFag.textContent = 'Årspris: 1 490 kr/år (ca. 124 kr/mnd – betal for 10 måneder, få 12) · 0 % MVA.';
+
+          numOrg.textContent = '2 490 kr';
+          perOrg.textContent = '/ måned';
+          subOrg.textContent = 'Inntil 10 mottakere · 0 % MVA (mval. § 6-1). Inntil 25 mottakere: 3 990 kr/mnd.';
+        }
+
+        refreshCheckoutLinks();
+      }
+
+      for (var b = 0; b < billingBtns.length; b++) {
+        billingBtns[b].addEventListener('click', function () {
+          setBillingPeriod(this.getAttribute('data-billing-btn'));
+        });
+      }
+
+      /* 3. Ekspanderbar leseprøve */
+      var toggleBtn = document.getElementById('toggleSampleBtn');
+      var sampleBox = document.getElementById('sampleCollapsible');
+      var sampleFade = document.getElementById('sampleFade');
+
+      if (toggleBtn && sampleBox && sampleFade) {
+        toggleBtn.addEventListener('click', function () {
+          var expanded = sampleBox.classList.toggle('expanded');
+          sampleFade.style.display = expanded ? 'none' : 'block';
+          toggleBtn.textContent = expanded ? 'Skjul deler av leseprøven ↑' : 'Vis hele leseprøven ↓';
+          if (!expanded) {
+            var target = document.getElementById('leseprove');
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      }
+
+      /* 4. Sikker innlasting av «I dagens utgave» (kun textContent, aldri innerHTML) */
+      function loadDailyPulse() {
+        if (!window.fetch) return;
+        fetch('dagens-utgave.json', { cache: 'no-cache' })
+          .then(function (res) {
+            if (!res.ok) return null;
+            return res.json();
+          })
+          .then(function (data) {
+            if (!data || !Array.isArray(data.topics) || data.topics.length === 0) return;
+
+            var listEl = document.getElementById('pulseList');
+            var dateEl = document.getElementById('pulseDate');
+            var badgeTextEl = document.getElementById('pulseBadgeText');
+            var dotEl = document.getElementById('pulseDot');
+            if (!listEl || !dateEl || !badgeTextEl || !dotEl) return;
+
+            var isFreshLive = false;
+            if (data.isLiveEdition === true && typeof data.updatedIso === 'string') {
+              var parsedMs = Date.parse(data.updatedIso);
+              if (!isNaN(parsedMs)) {
+                var ageHours = (Date.now() - parsedMs) / (1000 * 60 * 60);
+                if (ageHours >= -2 && ageHours <= 72) {
+                  isFreshLive = true;
+                }
+              }
+            }
+
+            if (isFreshLive) {
+              dotEl.classList.add('is-live');
+              badgeTextEl.textContent = 'I dagens utgave';
+            } else {
+              dotEl.classList.remove('is-live');
+              badgeTextEl.textContent = 'Fra redaksjonsradaren';
+            }
+
+            if (typeof data.dateLabel === 'string' && data.dateLabel.trim().length > 0) {
+              dateEl.textContent = data.dateLabel.trim().slice(0, 110);
+            }
+
+            while (listEl.firstChild) {
+              listEl.removeChild(listEl.firstChild);
+            }
+
+            var maxItems = Math.min(data.topics.length, 4);
+            for (var i = 0; i < maxItems; i++) {
+              var line = String(data.topics[i] || '').trim();
+              if (!line) continue;
+              var li = document.createElement('li');
+              li.textContent = line.slice(0, 220);
+              listEl.appendChild(li);
+            }
+          })
+          .catch(function () {
+            /* Beholder statisk reserveinnhold ved offline/feil */
+          });
+      }
+
+      loadDailyPulse();
+
+      /* 5. Smart mobil-handlingslinje (vises ved scroll, skjules når prisseksjonen er midt på skjermen) */
+      var stickyBar = document.getElementById('mobileStickyBar');
+      var heroCta = document.getElementById('heroPrimaryCta');
+      var pricingSec = document.getElementById('priser');
+
+      function updateStickyBar() {
+        if (!stickyBar || !heroCta || !pricingSec) return;
+        var heroRect = heroCta.getBoundingClientRect();
+        var priceRect = pricingSec.getBoundingClientRect();
+        var viewportH = window.innerHeight || document.documentElement.clientHeight;
+
+        var pastHero = heroRect.bottom < 0;
+        var insidePricing = priceRect.top < viewportH * 0.65 && priceRect.bottom > viewportH * 0.35;
+
+        stickyBar.classList.toggle('visible', pastHero && !insidePricing);
+      }
+
+      window.addEventListener('scroll', updateStickyBar, { passive: true });
+      window.addEventListener('resize', updateStickyBar, { passive: true });
+    })();
+  </script>
 </body>
 </html>
